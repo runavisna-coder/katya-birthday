@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -133,10 +134,10 @@ footer{text-align:center;font-size:10px;padding:25px 10px;line-height:2}
   <p>некоторые знакомства начинаются с великих событий. наше — с двух девочек, которым было страшно идти домой по отдельности.</p>
   <figure class="polaroid">
    <span class="tape"></span>
-   <img src="katya-photo.jpg" alt="наша фотография" onerror="this.alt='Здесь будет наша фотография — katya-photo.jpg';this.style.minHeight='220px';this.style.background='#f8e8ef'">
+   <img src="katya-photo.png" alt="наша фотография" onerror="this.alt='Здесь будет наша фотография — katya-photo.png';this.style.minHeight='220px';this.style.background='#f8e8ef'">
    <figcaption>my favourite girls ♡</figcaption>
   </figure>
-  <div class="tag">тамара + катя</div><div class="tag">ходят парой</div><div class="tag">since day one</div>
+  <div class="tag">рина + катя</div><div class="tag">ходят парой</div><div class="tag">since day one</div>
   <p class="hand">evidence that we were meant to find each other ✿</p>
  </div>
  <div class="card">
@@ -178,7 +179,7 @@ footer{text-align:center;font-size:10px;padding:25px 10px;line-height:2}
   <div class="card center">
    <div class="big">♡ ♡ ♡</div>
    <h2>дело о дружбе закрытию не подлежит</h2>
-   <p>все улики собраны, все чувства доказаны.<br>продолжение следует — в новых приключениях Тамары и Кати.</p>
+   <p>все улики собраны, все чувства доказаны.<br>продолжение следует — в новых приключениях Рины и Кати.</p>
    <p class="hand">люблю тебя, моя няшечка вкусняшечка! ♡</p>
   </div>
   <button onclick="showPage('home')">ПРОЙТИ ЕЩЁ РАЗ ↻</button>
@@ -240,7 +241,6 @@ function revealLetter(){
   setTimeout(()=>content.scrollIntoView({behavior:'smooth',block:'center'}),180);
  }
 }
-function gift(){const box=document.getElementById('gift');box.classList.remove('hidden');box.scrollIntoView({behavior:'smooth',block:'center'});confetti();toast('С ДНЁМ РОЖДЕНИЯ, КАТЯ!!! 💗')}
 function confetti(){const symbols=['💗','🎀','✨','🌸','♡','🎉'];for(let i=0;i<45;i++){const el=document.createElement('div');el.className='confetti';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];el.style.left=Math.random()*100+'vw';el.style.animationDelay=Math.random()*1.5+'s';el.style.fontSize=(15+Math.random()*20)+'px';document.body.appendChild(el);setTimeout(()=>el.remove(),5000)}}
 </script>
 </body>
