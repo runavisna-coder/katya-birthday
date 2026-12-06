@@ -4,173 +4,300 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KATYA INCIDENT ♡</title>
+<title>KATYA INCIDENT.zip ♡</title>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=Rubik+Mono+One&display=swap');
 
+:root {
+  --pink: #f5b8d0;
+  --light: #fff3f7;
+  --dark: #38252d;
+  --hot: #fa78a8;
+  --yellow: #fff0a8;
+  --green: #e5f1c5;
+}
+
 * { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  background: #f7c9dc;
-  color: #38252d;
+  background: var(--pink);
+  color: var(--dark);
   font-family: 'Comfortaa', sans-serif;
   overflow-x: hidden;
 }
 
 header {
-  background: #fff0f5;
-  padding: 14px 20px;
-  border-bottom: 3px solid #38252d;
+  background: var(--light);
+  padding: 14px 18px;
+  border-bottom: 2px solid var(--dark);
   display: flex;
   justify-content: space-between;
-  font-size: 12px;
+  align-items: center;
+  font-size: 11px;
   font-weight: bold;
   position: sticky;
   top: 0;
-  z-index: 5;
+  z-index: 10;
+}
+
+header span:last-child {
+  color: #b94e78;
 }
 
 main {
   max-width: 760px;
   margin: auto;
-  padding: 25px 18px 60px;
-}
-
-.sticker {
-  display: inline-block;
-  background: #fff4a8;
-  border: 2px solid #38252d;
-  padding: 10px 15px;
-  transform: rotate(-5deg);
-  box-shadow: 3px 4px #38252d;
-  font-weight: bold;
-  font-size: 12px;
+  padding: 20px 17px 60px;
 }
 
 .hero {
   text-align: center;
-  padding: 45px 10px 30px;
+  padding: 50px 5px 35px;
   position: relative;
 }
 
-.hero h1 {
+.sticker {
+  display: inline-block;
+  background: var(--yellow);
+  border: 2px solid var(--dark);
+  padding: 10px 15px;
+  transform: rotate(-5deg);
+  box-shadow: 3px 4px var(--dark);
+  font-weight: bold;
+  font-size: 11px;
+}
+
+h1 {
   font-family: 'Rubik Mono One', sans-serif;
-  font-size: clamp(40px, 11vw, 78px);
+  font-size: clamp(42px, 11vw, 78px);
   line-height: 1;
-  margin: 25px 0 15px;
-  text-shadow: 4px 4px #fff0f5;
+  margin: 28px 0 15px;
+  text-shadow: 4px 4px var(--light);
 }
 
 .hero p {
+  font-size: 13px;
   font-weight: bold;
-  font-size: 14px;
+  line-height: 1.7;
 }
 
 .star {
-  font-size: 35px;
   position: absolute;
+  font-size: 32px;
+  animation: float 2s infinite alternate;
 }
 
-.s1 { top: 30px; left: 8%; }
-.s2 { top: 100px; right: 7%; }
+.s1 { top: 35px; left: 7%; }
+.s2 { top: 115px; right: 7%; }
 
-.card {
-  background: #fff7ed;
-  border: 2px solid #38252d;
-  box-shadow: 6px 6px #38252d;
-  padding: 22px;
-  margin: 30px 5px;
-  transform: rotate(-1deg);
-}
-
-.card h2 {
-  font-family: 'Rubik Mono One', sans-serif;
-  font-size: 19px;
-  margin-top: 0;
-}
-
-.label {
-  font-size: 10px;
-  font-weight: bold;
-  color: #c04c78;
-  letter-spacing: 2px;
-}
-
-button {
-  background: #ff83ad;
-  color: #38252d;
-  border: 2px solid #38252d;
-  box-shadow: 4px 4px #38252d;
-  padding: 14px 20px;
-  border-radius: 3px;
-  font-family: 'Comfortaa', sans-serif;
-  font-weight: bold;
-  cursor: pointer;
-  transition: .15s;
-}
-
-button:active {
-  transform: translate(3px,3px);
-  box-shadow: 1px 1px #38252d;
-}
-
-button:hover { background: #ffb1cb; }
-
-.center { text-align: center; }
-
-.hidden { display: none; }
-
-.list {
-  line-height: 2;
-  font-size: 14px;
-}
-
-.result {
-  background: #e7f2c5;
-  padding: 16px;
-  border: 2px dashed #38252d;
-  margin-top: 15px;
-  transform: rotate(1deg);
-  font-weight: bold;
+@keyframes float {
+  to { transform: translateY(-10px) rotate(15deg); }
 }
 
 .big {
   font-size: 38px;
-  text-align: center;
-  margin: 12px;
+  margin: 15px;
+}
+
+button {
+  background: var(--hot);
+  color: var(--dark);
+  border: 2px solid var(--dark);
+  box-shadow: 4px 4px var(--dark);
+  padding: 13px 18px;
+  font-family: 'Comfortaa', sans-serif;
+  font-weight: bold;
+  font-size: 12px;
+  cursor: pointer;
+  transition: .15s;
+  border-radius: 3px;
+}
+
+button:hover {
+  background: #ffacc9;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translate(3px,3px);
+  box-shadow: 1px 1px var(--dark);
+}
+
+.card {
+  background: var(--light);
+  border: 2px solid var(--dark);
+  box-shadow: 5px 5px var(--dark);
+  padding: 23px;
+  margin: 30px 4px;
+  position: relative;
+}
+
+.card:nth-of-type(even) {
+  transform: rotate(1deg);
+}
+
+.card:nth-of-type(odd) {
+  transform: rotate(-1deg);
+}
+
+.label {
+  font-size: 9px;
+  font-weight: bold;
+  color: #bd4d79;
+  letter-spacing: 2px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-family: 'Rubik Mono One', sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 8px 0 16px;
+}
+
+p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.result {
+  background: var(--green);
+  padding: 16px;
+  border: 2px dashed var(--dark);
+  margin-top: 17px;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1.7;
+}
+
+.hidden { display: none; }
+
+.list {
+  font-size: 13px;
+  line-height: 2.2;
+}
+
+.center { text-align: center; }
+
+.progress {
+  height: 13px;
+  border: 2px solid var(--dark);
+  background: white;
+  margin: 15px 0;
+  overflow: hidden;
+}
+
+.progress div {
+  height: 100%;
+  width: 0%;
+  background: var(--hot);
+  transition: width .5s;
+}
+
+.terminal {
+  background: #342832;
+  color: #ffb6d0;
+  padding: 18px;
+  border: 3px solid var(--dark);
+  box-shadow: 5px 5px var(--dark);
+  margin-top: 15px;
+  font-family: monospace;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.terminal input {
+  width: 100%;
+  background: #fff0f5;
+  border: 2px solid var(--hot);
+  padding: 12px;
+  font-family: monospace;
+  font-size: 15px;
+  margin: 10px 0;
+  color: var(--dark);
+}
+
+.terminal button {
+  width: 100%;
 }
 
 footer {
   text-align: center;
-  font-size: 11px;
-  padding: 30px;
-  opacity: .7;
+  font-size: 10px;
+  padding: 30px 10px;
+  line-height: 2;
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: var(--light);
+  border: 2px solid var(--dark);
+  box-shadow: 3px 3px var(--dark);
+  padding: 14px 18px;
+  font-size: 12px;
+  font-weight: bold;
+  z-index: 30;
+  text-align: center;
+  width: max-content;
+  max-width: 90%;
+  transition: .3s;
+}
+
+.toast.show {
+  transform: translateX(-50%) translateY(0);
 }
 
 .confetti {
-  font-size: 25px;
-  display: inline-block;
-  animation: bounce 1.5s infinite alternate;
+  position: fixed;
+  top: -20px;
+  z-index: 50;
+  pointer-events: none;
+  animation: fall 3s linear forwards;
 }
 
-@keyframes bounce {
-  to { transform: translateY(-9px) rotate(12deg); }
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
 }
+
+.heart {
+  color: #f06c9d;
+  font-size: 20px;
+}
+
+.small {
+  font-size: 10px;
+  opacity: .7;
+}
+
 </style>
 </head>
 
 <body>
 
 <header>
-  <span>♡ KATYA INCIDENT</span>
+  <span onclick="toast('НЕ ТРОГАТЬ. СЛУЖЕБНЫЙ ЛОГОТИП. ♡')">
+    ♡ KATYA INCIDENT
+  </span>
   <span>CLASSIFIED FILE №001</span>
 </header>
 
 <main>
 
+<!-- ГЛАВНАЯ -->
+
 <section class="hero">
+
   <span class="star s1">✳</span>
   <span class="star s2">♡</span>
 
@@ -178,86 +305,366 @@ footer {
 
   <h1>KATYA<br>INCIDENT</h1>
 
-  <p>официальное расследование одного дня рождения</p>
+  <p>
+    официальное расследование<br>
+    одного подозрительно прекрасного дня рождения
+  </p>
 
   <div class="big">🎀 🧁 🐈</div>
 
-  <button onclick="document.getElementById('case').scrollIntoView({behavior:'smooth'})">
+  <button onclick="go('case')">
     НАЧАТЬ РАССЛЕДОВАНИЕ ↓
   </button>
+
+  <p class="small">доступ предоставлен исключительно имениннице</p>
+
 </section>
 
+<!-- ДОСЬЕ -->
+
 <section class="card" id="case">
+
   <div class="label">ДОКУМЕНТ №001 / ЛИЧНОЕ ДЕЛО</div>
+
   <h2>подозреваемая: катя</h2>
 
-  <p>Статус: подозрительно прекрасная.</p>
-  <p>Уровень опасности: критический.</p>
-  <p>Особые приметы: вызывает привязанность, смех и желание подарить ей всё.</p>
+  <p>
+    Статус: подозрительно прекрасная.<br>
+    Уровень опасности: критический.<br>
+    Особые приметы: вызывает привязанность, смех и желание подарить ей всё.
+  </p>
 
   <div class="result">
     ⚠️ ВНИМАНИЕ: сегодня подозреваемая официально стала на год прекраснее.
   </div>
+
+  <p class="small">личное дело обновлено автоматически. вопросов не задавать.</p>
+
 </section>
 
+<!-- ОБВИНЕНИЯ -->
+
 <section class="card">
+
   <div class="label">ОТДЕЛ ОСОБО ВАЖНЫХ ПРЕСТУПЛЕНИЙ</div>
+
   <h2>в чём обвиняется?</h2>
 
   <div class="list">
     ☑ быть слишком классной<br>
     ☑ занимать слишком много места в мыслях<br>
     ☑ портить другим людям критерии дружбы<br>
-    ☑ существовать и этим всё портить для остальных (они завидуют)<br>
-    ☑ незаконно присваивать любовь окружающих
+    ☑ незаконно присваивать любовь окружающих<br>
+    ☑ существовать и этим всё портить для остальных
   </div>
+
+  <div class="result">
+    ВЕРДИКТ: виновна по всем пунктам. Приговор — быть любимой.
+  </div>
+
 </section>
 
+<!-- ГЕНЕРАТОР -->
+
 <section class="card center">
+
+  <div class="label">АВТОМАТИЧЕСКАЯ СИСТЕМА ОБВИНЕНИЙ</div>
+
+  <h2>новое дело открыто...</h2>
+
+  <p>Следствие обнаружило дополнительные подозрительные обстоятельства.</p>
+
+  <div class="big">🔎</div>
+
+  <button onclick="accuse()">НАЙТИ ЕЩЁ ОДНО ОБВИНЕНИЕ</button>
+
+  <div class="result" id="accusation">
+    нажми кнопку, чтобы узнать правду.
+  </div>
+
+</section>
+
+<!-- ЭКСПЕРТИЗА -->
+
+<section class="card center">
+
   <div class="label">ПСИХОЛОГИЧЕСКАЯ ЭКСПЕРТИЗА</div>
+
   <h2>насколько катя легенда?</h2>
 
-  <div class="big">💗</div>
-  <button onclick="check()">ПОЛУЧИТЬ РЕЗУЛЬТАТ</button>
+  <p>Проводим независимое исследование.</p>
+
+  <button onclick="check()">ЗАПУСТИТЬ ЭКСПЕРТИЗУ</button>
+
+  <div class="progress">
+    <div id="bar"></div>
+  </div>
 
   <div id="answer" class="result hidden">
-    Результат: 1000/10. Эксперты в шоке. Дело закрыто.
+    Результат: 1000/10.<br>
+    Эксперты в шоке. Исследование прекращено из-за невозможности измерить величие.
   </div>
+
 </section>
 
+<!-- СЕКРЕТНЫЙ ТЕРМИНАЛ -->
+
+<section class="card">
+
+  <div class="label">ЗАЩИЩЁННЫЙ СЕРВЕР / ACCESS REQUIRED</div>
+
+  <h2>секретный терминал</h2>
+
+  <p>
+    Обнаружен скрытый файл. Для доступа необходимо пройти проверку.
+  </p>
+
+  <div class="terminal">
+    KATYA_OS v.2026<br>
+    ---------------------<br>
+    SYSTEM: ACCESS DENIED<br>
+    SECURITY QUESTION:<br><br>
+    Кто сегодня самый главный человек на планете?
+    <br><br>
+
+    <input id="password" placeholder="введи ответ..." autocomplete="off">
+
+    <button onclick="unlock()">ПОДТВЕРДИТЬ ЛИЧНОСТЬ</button>
+
+    <p id="terminalAnswer" style="color:#fff0a8"></p>
+  </div>
+
+  <div id="secret" class="result hidden">
+    <div class="big">🔓💗</div>
+    ДОСТУП РАЗРЕШЁН!<br><br>
+    Поздравляем, пользователь Катя. Вы успешно подтвердили, что являетесь главным событием этого дня.
+    <br><br>
+    Секретный файл: вы невероятная. Это не ошибка системы.
+  </div>
+
+</section>
+
+<!-- ФАКТЫ -->
+
 <section class="card center">
-  <div class="label">ПОСЛЕДНИЙ ДОКУМЕНТ</div>
+
+  <div class="label">НЕЗАВИСИМОЕ ИССЛЕДОВАНИЕ</div>
+
+  <h2>научные факты о кате</h2>
+
+  <p>Выбери карточку. Учёные уже всё проверили.</p>
+
+  <button onclick="fact()">РАСКРЫТЬ ФАКТ</button>
+
+  <div class="result" id="fact">
+    [данные засекречены]
+  </div>
+
+</section>
+
+<!-- ФИНАЛ -->
+
+<section class="card center">
+
+  <div class="label">ПОСЛЕДНИЙ ДОКУМЕНТ / НЕ ДЛЯ ПОСТОРОННИХ</div>
+
   <h2>а теперь самое важное...</h2>
 
-  <p>Все предыдущие материалы были собраны исключительно для того, чтобы доставить этот файл.</p>
+  <p>
+    Всё предыдущее расследование проводилось исключительно ради этого момента.
+  </p>
+
+  <div class="big">🎂 💌 🎀</div>
 
   <button onclick="gift()">ОТКРЫТЬ СЕКРЕТНЫЙ ФАЙЛ ♡</button>
 
   <div id="gift" class="result hidden">
-    <div class="big">🎂💌🎀</div>
-    С ДНЁМ РОЖДЕНИЯ, КАТЯ!<br><br>
-    Желаю тебе огромного количества счастья, самых безумных приключений, исполнения желаний и людей, рядом с которыми можно быть собой.<br><br>
-    Пусть жизнь будет к тебе невероятно добра. Ты заслуживаешь всего самого прекрасного. ♡
+
+    <div class="big">💗🎉💗</div>
+
+    <h2>С ДНЁМ РОЖДЕНИЯ, КАТЯ!</h2>
+
+    Желаю тебе огромного количества счастья, самых безумных приключений, исполнения желаний и людей, рядом с которыми можно быть собой.
+
+    <br><br>
+
+    Пусть жизнь будет к тебе невероятно добра. Пусть поводов смеяться будет больше, чем поводов грустить, а всё хорошее случается чаще, чем ты ожидаешь.
+
+    <br><br>
+
+    Ты заслуживаешь всего самого прекрасного. И это не просто формальность, а официальное заключение следственной комиссии.
+
+    <div class="big">♡ ♡ ♡</div>
+
+    <p>дело закрыто. катя навсегда легенда.</p>
+
   </div>
+
 </section>
 
 <footer>
   KATYA INCIDENT © 2026<br>
-  создано с любовью и подозрительно большим количеством розового
+  создано с любовью и подозрительно большим количеством розового<br>
+  <span class="heart">♥</span> END OF INVESTIGATION <span class="heart">♥</span>
 </footer>
 
 </main>
 
+<div class="toast" id="toast"></div>
+
 <script>
-function check() {
-  document.getElementById('answer').classList.remove('hidden');
+
+function go(id) {
+  document.getElementById(id).scrollIntoView({
+    behavior: 'smooth'
+  });
 }
 
-function gift() {
-  document.getElementById('gift').classList.remove('hidden');
+let toastTimer;
+
+function toast(message) {
+  const box = document.getElementById('toast');
+  box.textContent = message;
+  box.classList.add('show');
+
+  clearTimeout(toastTimer);
+
+  toastTimer = setTimeout(() => {
+    box.classList.remove('show');
+  }, 2500);
 }
+
+// ГЕНЕРАТОР ОБВИНЕНИЙ
+
+const accusations = [
+  'Подозревается в незаконном распространении хорошего настроения.',
+  'Украла сердца нескольких человек. Возвращать отказывается.',
+  'Слишком часто оказывается права. Подозрительно.',
+  'Незаконно занимает первые места в рейтингах любимых людей.',
+  'Была замечена в попытке быть идеальной. Попытка оказалась успешной.',
+  'Создала вокруг себя культ личности. Последователи довольны.',
+  'Обладает слишком высокой концентрацией обаяния.',
+  'Использует улыбку в корыстных целях. Пострадавшие не жалуются.',
+  'Подозревается в том, что является подарком судьбы.',
+  'Слишком хороша для обычного уголовного кодекса.'
+];
+
+function accuse() {
+  const item = accusations[
+    Math.floor(Math.random() * accusations.length)
+  ];
+
+  document.getElementById('accusation').textContent =
+    '⚠️ НОВОЕ ОБВИНЕНИЕ: ' + item;
+}
+
+// ЭКСПЕРТИЗА
+
+function check() {
+  const bar = document.getElementById('bar');
+  const answer = document.getElementById('answer');
+
+  bar.style.width = '0%';
+  answer.classList.add('hidden');
+
+  setTimeout(() => {
+    bar.style.width = '100%';
+  }, 100);
+
+  setTimeout(() => {
+    answer.classList.remove('hidden');
+    toast('ЭКСПЕРТИЗА ЗАВЕРШЕНА ♡');
+  }, 750);
+}
+
+// СЕКРЕТНЫЙ ТЕРМИНАЛ
+
+function unlock() {
+  const input = document.getElementById('password');
+  const response = document.getElementById('terminalAnswer');
+  const secret = document.getElementById('secret');
+
+  const value = input.value.trim().toLowerCase();
+
+  if (
+    value === 'катя' ||
+    value === 'katya' ||
+    value === 'екатерина' ||
+    value === 'ты' ||
+    value === 'я'
+  ) {
+    response.textContent = 'IDENTITY CONFIRMED ✓';
+    secret.classList.remove('hidden');
+    toast('СЕКРЕТНЫЙ ФАЙЛ РАЗБЛОКИРОВАН!');
+  } else {
+    response.textContent = 'ACCESS DENIED. подумай ещё...';
+    secret.classList.add('hidden');
+  }
+}
+
+document.getElementById('password').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter') unlock();
+});
+
+// ФАКТЫ
+
+const facts = [
+  'Согласно исследованиям, 100% людей, знакомых с Катей, имеют прекрасный вкус.',
+  'Катя официально признана причиной как минимум одного счастливого дня.',
+  'Уровень легендарности превышает все известные единицы измерения.',
+  'В природе встречается крайне редко. Беречь, ценить, кормить вкусным.',
+  'Если бы Катя была приложением, её скачали бы даже без интернета.',
+  'В случае исчезновения Кати необходимо немедленно объявить национальный траур.',
+  'Улыбка Кати способна нарушить работу нескольких государственных учреждений.',
+  'Катя не опаздывает. Просто время иногда не успевает за ней.'
+];
+
+function fact() {
+  const item = facts[
+    Math.floor(Math.random() * facts.length)
+  ];
+
+  document.getElementById('fact').textContent = '📌 ' + item;
+}
+
+// ФИНАЛ И КОНФЕТТИ
+
+function gift() {
+  const box = document.getElementById('gift');
+
+  box.classList.remove('hidden');
+
+  box.scrollIntoView({
+    behavior: 'smooth',
+    block: 'center'
+  });
+
+  confetti();
+  toast('С ДНЁМ РОЖДЕНИЯ, КАТЯ!!! 💗');
+}
+
+function confetti() {
+  const symbols = ['💗', '🎀', '✨', '🌸', '♡', '🎉'];
+
+  for (let i = 0; i < 45; i++) {
+    const el = document.createElement('div');
+
+    el.className = 'confetti';
+    el.textContent = symbols[
+      Math.floor(Math.random() * symbols.length)
+    ];
+
+    el.style.left = Math.random() * 100 + 'vw';
+    el.style.animationDelay = Math.random() * 1.5 + 's';
+    el.style.fontSize = (15 + Math.random() * 20) + 'px';
+
+    document.body.appendChild(el);
+
+    setTimeout(() => el.remove(), 5000);
+  }
+}
+
 </script>
 
 </body>
 </html>
-  
